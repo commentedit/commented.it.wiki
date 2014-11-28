@@ -79,7 +79,7 @@ git push
 
 ## Add commented.it on your website
 
-Make sure the main content (which others can suggest modifications to) to is wrapped inside ```<article></article>``` HTML tags.
+Make sure the main content (which others can suggest modifications to) is wrapped inside ```<article></article>``` HTML tags.
 After the main content, add the following:
 ```html
 <script data-isso="https://commentedit-YOUR_DOMAIN.rhcloud.com/"
