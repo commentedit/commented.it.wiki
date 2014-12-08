@@ -91,5 +91,7 @@ After the main content, add the following:
 
 ```
 git pull --no-edit upstream master
+make js
+git commit -a -m "merge update"
 git push
 ```
