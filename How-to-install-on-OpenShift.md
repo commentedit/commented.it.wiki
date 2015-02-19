@@ -20,7 +20,7 @@ npm install -g bower uglifyjs
 
 Go to an appropriate directory and create the app from source:
 ```
-rhc app create commentedit python-3.3 --from-code https://github.com/unkilodeplumes/commented.it &&
+rhc app create commentedit python-3.3 --from-code https://github.com/commentedit/commented.it &&
 cd commentedit
 ```
 
